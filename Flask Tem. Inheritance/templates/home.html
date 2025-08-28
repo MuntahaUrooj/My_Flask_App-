@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+  <h2 style="color: #00695c; margin-bottom: 20px; margin-left: 20px;">Welcome to Dr. Mantasha's Dental Clinic</h2>
+
+  <p style="line-height: 1.8; font-size: 18px;margin-left: 20px;">
+    At <strong>Dr. Mantasha's Clinic</strong>, we are dedicated to providing top-notch dental care with a gentle touch. Our goal is to ensure every patient feels comfortable, confident, and cared for during every visit.
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 30px;">
+    <div style="flex: 1; min-width: 200px; background-color: #e0f2f1; padding: 20px; border-radius: 8px;">
+      <h3 style="color: #00796b;">🦷 Comprehensive Care</h3>
+      <p>We offer everything from basic cleanings to complex root canal treatments, all under one roof.</p>
+    </div>
+
+    <div style="flex: 1; min-width: 280px; background-color: #e0f7fa; padding: 20px; border-radius: 8px;">
+      <h3 style="color: #00796b;">💡 Expert Advice</h3>
+      <p>Receive honest and professional advice from Dr. Mantasha who believes in ethical, transparent treatment.</p>
+    </div>
+
+    <div style="flex: 1; min-width: 280px; background-color: #f1f8e9; padding: 20px; border-radius: 8px;">
+      <h3 style="color: #00796b;">😷 Hygiene & Safety</h3>
+      <p>Our clinic follows strict hygiene protocols to maintain a clean and safe environment for every patient.</p>
+    </div>
+  </div>
+
+  <div style="margin-top: 40px;">
+    <a href="/services" style="background-color: #00695c; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: bold;">
+      View Our Services
+    </a>
+  </div>
+{% endblock %}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students marking</title>
+</head>
+<body>
+    {#this comment is use only for jinja templates not for python or html#}
+   
+    <h1>Students Marks</h1>
+
+    {#{{ student }}: outputs the current student name (e.g., "Ali")#}
+    {#{{ marks.get(student) }}: fetches the marks of that student from the marks dictionary#}
+    
+    <ul>
+      {% for student in marks.keys() %}
+        <li>the marks of  {{student}} is {{ marks.get(student) }}</li>  
+     {% endfor %}
+    </ul>
+
+<h2>If </h2>
+<ul>
+      {% for fellow in marks.keys() %}
+
+        <li>the marks of  {{fellow}} is {{ marks.get(fellow) }}
+        {%if fellow == "Dr. Mantasha"%}
+         — <strong style="color: green">🌟 Topper!</strong>
+         {% endif %}
+        
+        </li> 
+         {% endfor %} 
+    </ul>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students marking condition</title>
+</head>
+<body>
+   
+    <h1>Students Marks</h1>
+
+
+<h2>If </h2>
+<ul>
+      {% for fellow in marks.keys() %}
+
+        <li>the marks of  {{fellow}} is {{ marks.get(fellow) }}
+
+        {%if marks.get(fellow) > 90%}
+        <span style= "color:green"><b>(These Students are Brillient🌟)</b></span>
+        {% endif %}
+        
+        </li> 
+         {% endfor %} 
+    </ul>
+
+</body>
+</html>

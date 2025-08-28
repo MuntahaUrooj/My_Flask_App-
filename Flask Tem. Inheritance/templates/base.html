@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dentist Clinic</title>
+     <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #f4f9f9;
+      color: #333;
+      padding-bottom: 50px;
+    }
+
+    nav {
+      background-color: #009688;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    nav h1 {
+      color: white;
+      font-size: 28px;
+    }
+
+    nav {
+  background-color: #009688;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+nav .logo {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between image and name */
+}
+
+nav .logo img {
+  height: 50px;
+  border-radius: 40px;
+  margin-right: 650px;
+  width: 40px;
+}
+
+nav .logo h1 {
+  color: white;
+  font-size: 28px;
+  margin: 0;
+  font-weight: bold;
+}
+
+
+    nav div a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    nav div a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #004d40;
+      color: white;
+      padding: 15px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    .logo img{
+       border-radius: 40px;
+     left: 800px;
+    }
+
+  </style>
+</head>
+<body>
+    <nav>
+     <h1>Dr. Mantasha's Clinic</h1>
+     <div class="logo">
+        <img src="{{ url_for('static', filename='bestdrever.webp') }}" alt=""></div>
+
+    <div>
+        <a href="/"><span>Home</span></a>
+        <a href="/about"><span>About</span></a>
+        <a href="/experties"><span>Experties</span></a>
+        <a href="/services"><span>Services</span></a>
+        
+    </div>
+    </nav>
+
+    {% block content  %}    {% endblock %}
+    <footer>
+        Good Smile with Clean Teeth
+    </footer>
+</body>
+</html>
